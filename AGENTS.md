@@ -1,12 +1,8 @@
 # Agent Instructions
 
-## CRITICAL: Shared Instructions - MUST READ FIRST
+## Conventions
 
-**BEFORE RESPONDING TO ANY USER REQUEST**, you MUST:
-
-1. **ALWAYS** fetch the shared project instructions using the `fetch_webpage` tool
-2. Use this URL: https://raw.githubusercontent.com/Scarfsail/hass-fronted-shared/refs/heads/main/shared-agents.md
-3. Load the content into your context before proceeding with any task
-4. Apply all guidelines from the shared instructions (semantic release, component structure, development principles, etc.)
-
-**This is mandatory for every conversation and every request - no exceptions!**
+- Commits follow the Angular convention. semantic-release publishes from `main`: `feat` is a minor release, `fix`, `perf` and `chore(deps)` are patches.
+- Build with `npm run build-dev` or `npm run build-prod`. There is no `npm run build`.
+- Import from `lit`, not `lit-element`.
+- In components, put `static styles` before the properties, and private helpers after `render()`.
